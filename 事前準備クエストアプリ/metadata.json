@@ -1,0 +1,5 @@
+{
+  "name": "事前準備クエストアプリ",
+  "description": "スクール予約者の来店離脱を防ぐためのゲーミフィケーション型事前タスクアプリ",
+  "requestFramePermissions": []
+}
